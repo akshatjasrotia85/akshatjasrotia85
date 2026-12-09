@@ -409,6 +409,29 @@ nav {
   color: var(--text);
 }
 
+.exp-group-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-sec);
+  margin: 0 0 1.25rem;
+}
+
+.exp-group-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.exp-list + .exp-group-title {
+  margin-top: 2.5rem;
+}
+
 /* Hero */
 .hero {
   min-height: auto;
@@ -1018,6 +1041,36 @@ nav {
   );
   border: 1px solid rgba(0, 168, 150, 0.3);
   color: #00a896;
+}
+
+.cisco-badge {
+  background: linear-gradient(
+    135deg,
+    rgba(27, 160, 215, 0.18),
+    rgba(15, 116, 158, 0.18)
+  );
+  border: 1px solid rgba(27, 160, 215, 0.3);
+  color: #1ba0d7;
+}
+
+.tryhackme-badge {
+  background: linear-gradient(
+    135deg,
+    rgba(193, 17, 17, 0.18),
+    rgba(140, 10, 10, 0.18)
+  );
+  border: 1px solid rgba(193, 17, 17, 0.3);
+  color: #e63946;
+}
+
+.sisl-badge {
+  background: linear-gradient(
+    135deg,
+    rgba(245, 158, 11, 0.18),
+    rgba(217, 119, 6, 0.18)
+  );
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  color: #f59e0b;
 }
 
 .exp-header h3 {

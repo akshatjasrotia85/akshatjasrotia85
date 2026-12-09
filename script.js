@@ -71,12 +71,12 @@
     { name: "Education",    icon: "graduation.svg", href: PAGES + "education.html" },
     { name: "Skills",       icon: "lightning.svg",  href: PAGES + "skills.html" },
     { name: "Projects",     icon: "code.svg",       href: PAGES + "projects.html" },
-    { name: "Experience",   icon: "briefcase.svg",  href: PAGES + "experience.html" },
+    { name: "Work Experience", icon: "briefcase.svg", href: PAGES + "work-experience.html" },
+    { name: "Internships",  icon: "book.svg",       href: PAGES + "internships.html" },
     { name: "Certificates", icon: "file.svg",       href: PAGES + "certificates.html" },
-    { name: "Achievements", icon: "ribbon.svg",     href: PAGES + "achievements.html" },
     { name: "Roadmap",      icon: "roadmap.svg",    href: PAGES + "roadmap.html" },
     { name: "Contact",      icon: "envelope.svg",   href: PAGES + "contact.html" },
-    { name: "CV",           icon: "download.svg",   href: PAGES + "resume.html", target: "_blank" }
+    { name: "CV",           icon: "download.svg",   href: PAGES + "cv.html", target: "_blank" }
   ];
 
   var VOID_ITEM = {
